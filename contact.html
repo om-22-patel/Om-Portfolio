@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Om Patel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <a class="brand" href="index.html"><img src="OP.png" class="logo" alt="Om Patel Logo"></a>
+    </div>
+    <div class="nav-right">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="blogs/blog1.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="contact">
+      <h1>Contact Me</h1>
+      <p>I'd love to hear from you! Feel free to reach out through the following channels:</p>
+      <ul>
+        <li><strong>Email:</strong> <a href="mailto:omrpatel2259@gmail.com">omrpatel2259@gmail.com</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/om-patel-88238b385" target="_blank">Om Patel</a></li>
+        <li><strong>Instagram:</strong> <a href="https://www.instagram.com/__.om.__.ptl.__" target="_blank">__.om.__.ptl.__</a></li>
+      </ul>
+      <p>You can also connect with me regarding collaboration, projects, internships, or just to chat about tech and design.</p>
+      <br>
+              <a class="btn" href="index.html">Back to Home</a>
+    </section>
+  </main>
+
+ <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+    
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/om-patel-88238b385" target="_blank">LinkedIn</a>
+        <a href="https://www.instagram.com/__.om.__.ptl.__" target="_blank">Instagram</a>
+        <a href="mailto:omrpatel2259@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Om Patel</div>
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('.nav-link');
+    const currentPath = window.location.pathname.split('/').pop();
+    links.forEach(link => {
+      if(link.getAttribute('href') === currentPath) link.classList.add('active');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

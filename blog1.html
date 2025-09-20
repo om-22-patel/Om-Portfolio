@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Journey — Om Patel</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <a class="brand" href="../index.html"><img src="../OP.png" class="logo" alt="Om Patel Logo"></a>
+    </div>
+    <div class="nav-right">
+      <a href="../index.html" class="nav-link">Home</a>
+      <a href="../about.html" class="nav-link">About</a>
+      <a href="../projects.html" class="nav-link">Projects</a>
+      <a href="blog1.html" class="nav-link">Blog</a>
+      <a href="../contact.html" class="nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container post">
+    <article class="post-card">
+      <header class="post-header">
+        <h1>My Journey as a First-Semester Computer Engineering Student</h1>
+        <p class="muted">Published: <time datetime="2025-09-20">September 20, 2025</time></p>
+      </header>
+
+      <section class="post-body">
+        <p>Hi! I’m <strong>Om Patel</strong>. As a first-semester Computer Engineering student, I wanted to start building projects and documenting my learning from day one. This blog captures my journey, small projects, and my growth as a student.</p>
+
+        <h2>Why I Started</h2>
+        <p>To practice real-world skills alongside my studies, I started building a portfolio, experimenting with design, and learning Git/GitHub.</p>
+
+        <h2>What I’m Learning</h2>
+        <ul>
+          <li>HTML & CSS</li>
+          <li>JavaScript Basics</li>
+          <li>UI/UX Design with Figma & Canva</li>
+          <li>Version Control using Git & GitHub</li>
+          <li>To Design Logos</li>
+        </ul>
+
+        <h2>Small Projects</h2>
+        <ul>
+          <li>Portfolio Website</li>
+          <li>To-Do Web App</li>
+          <li>Logo Mockups & Design Projects</li>
+        </ul>
+
+        <h2>Next Steps</h2>
+        <p>Enhance projects with interactive features, write tutorials, and share learning on LinkedIn.</p>
+
+        <p class="muted">Connect with me via LinkedIn or email from the Contact page.</p>
+      </section>
+      <br>
+
+
+      <footer class="post-footer">
+        <a class="btn" href="../projects.html">Back to Projects</a>
+        <a class="btn ghost" href="../contact.html">Contact</a>
+      </footer>
+    </article>
+  </main>
+
+<!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+    
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/om-patel-88238b385" target="_blank">LinkedIn</a>
+        <a href="https://www.instagram.com/__.om.__.ptl.__" target="_blank">Instagram</a>
+        <a href="mailto:omrpatel2259@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Om Patel</div>
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('.nav-link');
+    const currentPath = window.location.pathname.split('/').pop();
+    links.forEach(link => {
+      if(link.getAttribute('href') === currentPath) link.classList.add('active');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

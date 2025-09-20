@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Om Patel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-left">
+      <a class="brand" href="index.html"><img src="OP.png" class="logo" alt="Om Patel Logo"></a>
+    </div>
+    <div class="nav-right">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="blogs/blog1.html" class="nav-link">Blog</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </div>
+  </nav>
+
+  <main class="container">
+   <section class="about">
+  <h1>About Me</h1>
+  <p>Hello! I’m <strong>Om Patel</strong>, a passionate first-semester Computer Engineering student. I love combining coding, design, and creativity to build meaningful projects.</p>
+  <p>Currently, I am exploring:</p>
+  <ul>
+    <li>Web Development (HTML, CSS, JavaScript)</li>
+    <li>UI/UX Design using Figma & Canva</li>
+    <li>Git & GitHub for version control and collaboration</li>
+    <li>I also design creative logos for representing brands and personal projects, including my own portfolio logo.</li>
+    </ul>
+  <p>I enjoy documenting my learning journey through blogs and sharing knowledge with others.</p>
+<br>
+
+  <a href="projects.html" class="btn" id="connectBtn">Projects</a>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+    
+      </div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/om-patel-88238b385" target="_blank">LinkedIn</a>
+        <a href="https://www.instagram.com/__.om.__.ptl.__" target="_blank">Instagram</a>
+        <a href="mailto:omrpatel2259@gmail.com">Email</a>
+      </div>
+    </div>
+    <div class="copyright">© <span id="year"></span> Om Patel</div>
+  </footer>
+
+  <script>
+    const links = document.querySelectorAll('.nav-link');
+    const currentPath = window.location.pathname.split('/').pop();
+    links.forEach(link => {
+      if(link.getAttribute('href') === currentPath) link.classList.add('active');
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
